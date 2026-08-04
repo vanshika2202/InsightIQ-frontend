@@ -1,0 +1,409 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ===================================
+   PROFIT PAGE
+=================================== */
+
+.profit{
+
+    width:100%;
+
+    min-height:100vh;
+
+    padding:120px 35px 40px;
+
+    background:linear-gradient(
+        135deg,
+        #312e81 0%,
+        #5b21b6 45%,
+        #831843 100%
+    );
+
+    color:white;
+
+}
+
+/* ===================================
+   HEADER
+=================================== */
+
+.profit-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:40px;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+}
+
+.profit-header h1{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+}
+
+.profit-header p{
+
+    color:#dbeafe;
+
+    font-size:17px;
+
+}
+
+/* ===================================
+   CARDS
+=================================== */
+
+.profit-cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:25px;
+
+    margin-bottom:35px;
+
+}
+
+.profit-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:22px;
+
+    padding:28px;
+
+    box-shadow:0 18px 35px rgba(0,0,0,.18);
+
+    transition:.35s;
+
+}
+
+.profit-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:170px;
+
+    height:170px;
+
+    top:-80px;
+
+    left:-80px;
+
+    background:rgba(255,255,255,.07);
+
+    border-radius:50%;
+
+    transition:.5s;
+
+}
+
+.profit-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 22px 45px rgba(0,0,0,.28);
+
+}
+
+.profit-card:hover::before{
+
+    transform:scale(1.6);
+
+}
+
+.profit-icon{
+
+    width:72px;
+
+    height:72px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:18px;
+
+    font-size:32px;
+
+    color:white;
+
+    margin-bottom:20px;
+
+}
+
+.green{
+
+    background:#22c55e;
+
+}
+
+.blue{
+
+    background:#2563eb;
+
+}
+
+.orange{
+
+    background:#f59e0b;
+
+}
+
+.profit-card h3{
+
+    color:#dbeafe;
+
+    font-size:20px;
+
+    margin-bottom:15px;
+
+}
+
+.profit-card h2{
+
+    font-size:40px;
+
+    margin-bottom:12px;
+
+    color:white;
+
+}
+
+.profit-card span{
+
+    color:#86efac;
+
+    font-weight:600;
+
+}
+
+/* ===================================
+   TABLE
+=================================== */
+
+.profit-table{
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:22px;
+
+    padding:30px;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.20);
+
+    overflow-x:auto;
+
+}
+
+.profit-table h2{
+
+    margin-bottom:20px;
+
+    font-size:28px;
+
+}
+
+.profit-table table{
+
+    width:100%;
+
+    border-collapse:separate;
+
+    border-spacing:0 15px;
+
+}
+
+.profit-table thead tr{
+
+    background:linear-gradient(
+        135deg,
+        #2563eb,
+        #7c3aed
+    );
+
+}
+
+.profit-table th{
+
+    padding:18px;
+
+    text-align:left;
+
+    color:white;
+
+}
+
+.profit-table th:first-child{
+
+    border-radius:14px 0 0 14px;
+
+}
+
+.profit-table th:last-child{
+
+    border-radius:0 14px 14px 0;
+
+}
+
+.profit-table tbody tr{
+
+    background:rgba(255,255,255,.08);
+
+    transition:.35s;
+
+}
+
+.profit-table tbody tr:hover{
+
+    transform:translateY(-4px);
+
+    background:rgba(255,255,255,.18);
+
+}
+
+.profit-table td{
+
+    padding:18px;
+
+    color:white;
+
+}
+
+.profit-table td:first-child{
+
+    border-radius:14px 0 0 14px;
+
+}
+
+.profit-table td:last-child{
+
+    border-radius:0 14px 14px 0;
+
+    color:#4ade80;
+
+    font-weight:700;
+
+}
+
+/* ===================================
+   RESPONSIVE
+=================================== */
+
+@media(max-width:992px){
+
+.profit{
+
+padding:110px 25px 30px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.profit{
+
+padding:100px 18px 25px;
+
+}
+
+.profit-header{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+}
+
+.profit-header h1{
+
+font-size:32px;
+
+}
+
+.profit-cards{
+
+grid-template-columns:1fr;
+
+}
+
+.profit-table{
+
+padding:20px;
+
+}
+
+.profit-table th,
+.profit-table td{
+
+padding:14px;
+
+font-size:14px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.profit{
+
+padding:95px 15px 20px;
+
+}
+
+.profit-header h1{
+
+font-size:28px;
+
+}
+
+.profit-header p{
+
+font-size:15px;
+
+}
+
+.profit-card h2{
+
+font-size:32px;
+
+}
+
+}

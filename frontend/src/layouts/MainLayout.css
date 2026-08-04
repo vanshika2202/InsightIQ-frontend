@@ -1,0 +1,92 @@
+.layout{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    background:transparent;
+
+}
+
+/* Space for fixed navbar */
+
+.page-content{
+
+    flex:1;
+
+    width:100%;
+
+    box-sizing:border-box;
+
+}
+
+/* Large Laptop */
+
+@media (max-width:1200px){
+
+.page-content{
+
+    padding-top:75px;
+
+}
+
+}
+
+/* Tablet */
+
+@media (max-width:992px){
+
+.page-content{
+
+    padding-top:70px;
+
+}
+
+}
+
+/* Mobile */
+
+@media (max-width:768px){
+
+.page-content{
+
+    padding-top:65px;
+
+}
+
+}
+
+/* Small Mobile */
+
+@media (max-width:480px){
+
+.page-content{
+
+    padding-top:60px;
+
+}
+
+}
+
+
+/* ===========================
+   SIDEBAR OVERLAY
+=========================== */
+
+.sidebar-overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.45);
+
+    z-index:850;
+
+    backdrop-filter:blur(2px);
+
+}
